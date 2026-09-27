@@ -26,7 +26,7 @@ sudo mkinitcpio -P
 
 5. Substitua os arquivos de layout do desktop para trazer de volta a barra superior estilo GNOME e a Dock flutuante inferior adaptada ao tema
 ```bash
-interface/* ~/.config/
+cp -r interface/* ~/.config/
 ```
 
 6. Após concluir todos os comandos acima reinicie
